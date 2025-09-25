@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --verde-escuro: #277a38;
+    --verde-claro: #79927d;
+    --verd-oliva: #6b8e23;
+    --azul-claro: #7de0f3;
+    --marrom: #9c8c51;
+    --marrom-escuro: #555231;
+    --amrelim: #e9db9c;
+    --branco: #ffffff;
+}
+
+.nav-top {
+    background-color: var(--marrom-escuro);
+}
+
+.nav-item {
+    margin: 0.5em;
+}
+
+.nav-link {
+    color: var(--branco) !important;
+    border-radius: 0.5em;
+    background-color: var(--verd-oliva) !important;
+}
+
+.btn-buscar {
+    background-color: var(--verd-oliva) !important;
+    color: var(--branco) !important;
+}
+
+.divisao {
+    background-color: var(--marrom-escuro) !important;
+    text-align: center !important;
+    color: var(--branco) !important;
+    padding: 2em !important;
+}
+
+.car-img {
+    width: 100%;
+    height: 700px;
+    object-fit: cover; 
+}
+
+.carousel-item iframe {
+    width: 100%;
+    height: 100%; 
+    object-fit: cover; 
+}
+
+
+.carousel-inner {
+    height: 700px;
+}
+
+
+.carousel-caption {
+    width: auto !important;
+    background-color: rgba(114, 91, 65, 0.8) !important;
+    color: var(--branco) !important;
+    border-radius: 1em; 
+}
+
+.sec-pacotes{
+    margin-left: 10% !important;
+    margin-right: 10% !important;
+    justify-content: center !important;
+    margin: 1% !important;
+}
+
+.card{
+    padding: 1% !important;
+    margin: 0% 1% 1% !important;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+    text-align: center;
+}
+
+.btn {
+    width: 150px;
+    margin-top: auto;
+    background-color: var(--verd-oliva) !important;
+    color: var(--branco) !important;
+}
+
+.sec-contato{
+    margin-bottom: 10% !important;
+    margin-left: 10% !important;
+    margin-right: 10%;
+    margin-top: 5% !important;
+    width: 80% !important; /*Ajusta a largura do texto*/
+}
+
+footer {
+    background-color: var(--marrom-escuro);
+    color: white;
+    text-align: center;
+    padding: 1em;
+}
+
+.sec-contato-custom {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  margin: 5% 10% 10% 10%;
+}
+
+.formulario {
+  flex: 1;
+  max-width: 400px;
+}
+
+.divisor {
+  width: 2px;
+  background-color: var(--branco);
+  height: 100%;
+}
+
+.mapa {
+  flex: 1;
+  max-width: 600px;
+  border: 1px solid var(--verd-oliva);
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}

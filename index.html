@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vila Velha</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="shortcut icon" href="img/chad.png" type="image/x-icon">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-dark nav-top">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="javascript:void(0)">
+                    <img src="img/parquevilavelha.png" alt="" width="200px"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mynavbar">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#pacotes">Pacotes</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contatos">Contatos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="javascript:void(0)">Sobre</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex">
+                        <input class="form-control me-2" type="text" placeholder="Pesquisar">
+                        <button class="btn btn-buscar" type="button">Buscar</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+
+    </header>
+    <main>
+        <!-- Carousel -->
+        <div id="demo" class="carousel slide" data-bs-ride="carousel">
+            <!-- Indicators/dots -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="3"></button>
+            </div>
+
+            <!-- The slideshow/carousel -->
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="img/parque-Vila-Velha-ponta-grossa-1.webp" alt="" class="d-block w-100 car-img">
+                    <div class="carousel-caption">
+                        <h3>Parque Vila Velha</h3>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="img/buraco do padre.jpg" alt="" class="d-block w-100 car-img">
+                    <div class="carousel-caption">
+                        <h3>Buraco do Padre</h3>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="img/vista-aerea-cachoeira-da-mariquinha.jpg" alt="" class="d-block w-100 car-img">
+                    <div class="carousel-caption">
+                        <h3>Cachoeira da Mariquinha</h3>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="ratio ratio-16x9">
+                        <iframe width="560" height="315"
+                            src="https://www.youtube.com/embed/PQnl7BXSOws?si=8wuDNe1jfJwKS3me&amp;controls=0&autoplay=1&mute=1&rel=0&modestbranding=1"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Left and right controls/icons -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+
+        <div class="container-fluid divisao">
+            <h2>Visite a Vila Velha e região</h2>
+        </div>
+
+        <!-- PACOTES -->
+        <section id="pacotes" class="row sec-pacotes">
+            <div class="card col-3" style="width:300px">
+                <img class="card-img-top" src="img/card vila velha.jpg" alt="Card image">
+                <div class="card-body">
+                    <h4 class="card-title">Vila Velha</h4>
+                    <p class="card-text">Monumento natural milenar, presente em um parque ecológico</p>
+                    <a href="#" class="btn">Saber Mais</a>
+                </div>
+            </div>
+
+            <div class="card col-3" style="width:300px">
+                <img class="card-img-top" src="img/card mariquinha.jpg" alt="Card image">
+                <div class="card-body">
+                    <h4 class="card-title">Cachoeira da Mariquinha</h4>
+                    <p class="card-text">Encanta com suas águas e cenário natural. Ideal
+                        para quem busca tranquilidade e um banho refrescante em meio à mata.</p>
+                    <a href="#" class="btn">Saber Mais</a>
+                </div>
+            </div>
+
+            <div class="card col-3" style="width:300px">
+                <img class="card-img-top" src="img/card buraco do padre.jpeg" alt="Card image">
+                <div class="card-body">
+                    <h4 class="card-title">Buraco do Padre</h4>
+                    <p class="card-text">Formação rochosa impressionante, com uma enorme gruta e cachoeira. Perfeito para
+                        quem busca aventura e beleza natural em meio à vegetação.</p>
+                    <a href="#" class="btn">Saber Mais</a>
+                </div>
+            </div>
+
+            <div class="card col-3" style="width:350px">
+                <img class="card-img-top" src="img/pg.webp" alt="Card image">
+                <div class="card-body">
+                    <h4 class="card-title">Ponta Grossa</h4>
+                    <p class="card-text">Cidade mistura história, cultura e um cenário único dos Campos Gerais.</p>
+                    <a href="#" class="btn">Saber Mais</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="container-flex divisao">
+            <h2>Fale conosco</h2>
+        </div>
+
+        <section id="contatos" class="sec-contato-custom">
+            <div class="formulario">
+                <form action="">
+                    <div class="mb-3 mt-3">
+                        <label for="nome" class="form-label">Nome:</label>
+                        <input type="text" class="form-control" id="nome" placeholder="Digite seu nome" name="nome">
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email:</label>
+                        <input type="email" class="form-control" id="email" placeholder="Digite seu email" name="email">
+                    </div>
+                    <div class="mb-3">
+                        <label for="comentarios" class="form-label">Comentários:</label>
+                        <textarea class="form-control" rows="5" id="comentarios" name="comentarios"></textarea>
+                    </div>
+                    <div class="mb-3">
+                        <button type="submit" class="btn btn-primary">Enviar</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="divisor"></div>
+
+            <div class="mapa">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1320.1427485155443!2d-50.02163927239187!3d-25.246462710801477!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94e8166ba9e187bf%3A0xc7c892aaa083f4bb!2sParque%20Vila%20Velha!5e1!3m2!1spt-PT!2sbr!4v1758828084810!5m2!1spt-PT!2sbr"
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+
+
+    </main>
+
+    <footer>
+        <h1>Powered by Paraná</h1>
+    </footer>
+
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</html>
